@@ -29,6 +29,7 @@ Public homepage + privacy policy for the invoice Google OAuth app (domain **lebi
 | Site paths | `/` (hello + Lebie brand), `/privacy/` (short English privacy policy) |
 | Host | GitHub Pages (chosen 2026-11-07; no GoDaddy web hosting) |
 | GitHub | `s1ashz/lebie` (pushed 2026-11-07); remote `git@github.com-s1ashz:s1ashz/lebie.git` |
+| DNS | Apex A → GitHub Pages IPs; `www` CNAME → `s1ashz.github.io`. GitHub DNS check successful 2026-11-07. Custom TLS cert was still provisioning at that time (served `*.github.io` until ready). |
 | Contact on privacy page | `faturas.investimento@gmail.com` |
 
 ## Publish
